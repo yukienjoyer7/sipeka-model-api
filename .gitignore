@@ -158,8 +158,8 @@ data/
 *.tar.gz
 
 # Model Checkpoints (Big files)
-models/
-deploy/models/
+# models/
+# deploy/models/
 
 # Ignore the deploy folder itself if you want to keep GitHub clean 
 # (though keeping the app.py inside it is fine)

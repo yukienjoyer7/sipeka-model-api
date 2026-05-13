@@ -3,7 +3,7 @@ title: Food Spoilage Detection
 emoji: 🍎
 colorFrom: green
 colorTo: red
-sdk: fastapi
+sdk: docker
 app_file: app.py
 pinned: false
 ---
