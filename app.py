@@ -16,12 +16,9 @@ num_ftrs = model.head.in_features
 model.head = nn.Linear(num_ftrs, 2)
 
 # Load Swin weights
-try:
-    model.load_state_dict(torch.load("models/spoilage_model_swin_finetuned.pth", map_location=device))
-    model = model.to(device)
-    model.eval()
-except Exception as e:
-    print(f"Error loading model: {e}")
+model.load_state_dict(torch.load("models/spoilage_model_swin_finetuned.pth", map_location=device))
+model = model.to(device)
+model.eval()
 
 # Preprocessing transforms
 preprocess = transforms.Compose([
