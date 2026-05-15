@@ -1,6 +1,7 @@
-fastapi
-uvicorn
-python-multipart
-torch
-torchvision
-Pillow
+fastapi==0.136.1
+uvicorn==0.46.0
+python-multipart==0.0.28
+torch==2.10.0
+torchvision==0.25.0
+Pillow==12.1.0
+scikit-learn==1.8.0

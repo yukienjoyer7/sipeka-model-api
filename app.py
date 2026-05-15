@@ -31,7 +31,7 @@ preprocess = transforms.Compose([
 ])
 
 CLASS_NAMES = ["fresh", "spoiled"]
-MAX_FILE_SIZE = 20 * 1024 * 1024  # 10 MB
+MAX_FILE_SIZE = 20 * 1024 * 1024  # 20 MB
 
 @app.post("/predict")
 async def predict(file: UploadFile = File(...)):

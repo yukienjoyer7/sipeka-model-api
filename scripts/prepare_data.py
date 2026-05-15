@@ -2,6 +2,8 @@ import os
 import shutil
 import random
 
+random.seed(42)
+
 def prepare_data(source_dir, target_dir, classes_to_include):
     """
     Restructures the dataset into binary classes (fresh/spoiled).
